@@ -10,16 +10,7 @@
     "format": "eslint \"**/*.{js,jsx,ts,tsx}\" --fix && prettier \"**/*.{js,jsx,ts,tsx,json}\" --write",
     "web": "expo start --web",
     "test": "jest --ci",
-    "prepare": "husky",
-    "lint-staged": "lint-staged"
-  },
-  "lint-staged": {
-    "**/*.{js,ts,jsx,tsx}": [
-      "npm run lint",
-      "eslint --fix",
-      "prettier --write",
-      "git add ."
-    ]
+    "prepare": "husky"
   },
   "jest": {
     "preset": "jest-expo"
