@@ -5,6 +5,8 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 // import { ReactQueryDevtools } from '@tanstack/react-query-devtools';
 import { View, Text } from 'react-native';
 import './global.css';
+// import {MMKV} from 'react-native-mmkv';
+// export const storage = new MMKV();
 
 const queryClient = new QueryClient();
 
