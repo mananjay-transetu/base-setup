@@ -4,7 +4,7 @@ import { store } from './src/store/store';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { ReactQueryDevtools } from '@tanstack/react-query-devtools';
 import { View, Text, SafeAreaView } from 'react-native';
-import "./global.css"
+import './global.css';
 
 const queryClient = new QueryClient();
 
@@ -13,9 +13,7 @@ export default function App() {
     <Provider store={store}>
       <QueryClientProvider client={queryClient}>
         <View className="flex-1 items-center justify-center bg-white">
-          <Text className="text-xl font-bold text-blue-500">
-            Welcome to Nativewind!
-          </Text>
+          <Text className="text-xl font-bold text-blue-500">Welcome to Nativewind!</Text>
         </View>
         {/* <ReactQueryDevtools initialIsOpen={false} /> */}
       </QueryClientProvider>
